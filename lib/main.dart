@@ -1,0 +1,24 @@
+import 'package:flutter/material.dart';
+
+import 'catalogue_page.dart';
+
+void main() {
+  runApp(const MiniShopApp());
+}
+
+class MiniShopApp extends StatelessWidget {
+  const MiniShopApp({super.key});
+
+  @override
+  Widget build(BuildContext context) {
+    return MaterialApp(
+      debugShowCheckedModeBanner: false,
+      title: 'MiniShop Manager',
+      theme: ThemeData(
+        useMaterial3: true,
+        colorScheme: ColorScheme.fromSeed(seedColor: Colors.teal),
+      ),
+      home: const CataloguePage(),
+    );
+  }
+}
